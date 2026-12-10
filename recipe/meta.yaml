@@ -1,5 +1,5 @@
 {% set name = "menpo" %}
-{% set version = "0.12.1" %}
+{% set version = "0.13.0" %}
 # upstream supports 3.10, but conda-forge has no 3.10 build of cyvlfeat >=0.8.1 (python_min is 3.11), and
 # the noarch test environment is solved at python_min
 {% set python_min = "3.11" %}
@@ -9,8 +9,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 78a687c2c9020daaa717eb0df1baa34042fcaff17669a62eb5c2709e6f29173b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: bf40dcc29d15ca698e9ac5d5e3e20661089eab0a0fb0ccc89014449be6494239
 
 build:
   number: 0
